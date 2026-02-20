@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">عداد الأجرة</string>
+
+    <!-- Login Screen -->
+    <string name="driver_login">تسجيل الدخول</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="welcome">مرحباً، %s!</string>
+    <string name="name_required">الاسم مطلوب</string>
+    <string name="email_required">البريد الإلكتروني مطلوب</string>
+    <string name="email_invalid">أدخل بريد إلكتروني صالح</string>
+    <string name="password_required">يجب أن تكون كلمة المرور 4 أحرف على الأقل</string>
+    <string name="copyright">© 2025 Taxi Meter By Majbar</string>
+
+    <!-- Main Screen -->
+    <string name="taxi_meter_title">عداد الأجرة</string>
+    <string name="start_ride">بدء الرحلة</string>
+    <string name="stop_ride">إيقاف</string>
+    <string name="distance_label">المسافة:</string>
+    <string name="time_label">الوقت:</string>
+    <string name="fare_label">الأجرة الإجمالية:</string>
+    <string name="km_unit">كم</string>
+    <string name="min_unit">دقيقة</string>
+    <string name="currency">درهم</string>
+    <string name="speed_unit">كم/س</string>
+    <string name="ready_to_start">جاهز للبدء</string>
+    <string name="trip_in_progress">الرحلة قيد التقدم…</string>
+    <string name="ride_started">بدأت الرحلة!</string>
+    <string name="ride_ended">انتهت الرحلة!</string>
+    <string name="profile">الملف</string>
+    <string name="history">السجل</string>
+
+    <!-- Driver Profile -->
+    <string name="driver_profile">ملف السائق</string>
+    <string name="driver_name">الاسم:</string>
+    <string name="driver_age">العمر:</string>
+    <string name="driver_license">نوع الرخصة:</string>
+    <string name="show_qr">عرض رمز QR</string>
+    <string name="hide_qr">إخفاء رمز QR</string>
+
+    <!-- Settings -->
+    <string name="settings">الإعدادات</string>
+    <string name="driver_information">معلومات السائق</string>
+    <string name="fare_configuration">إعدادات الأجرة</string>
+    <string name="language">اللغة</string>
+    <string name="theme">المظهر</string>
+    <string name="first_name">الاسم الأول</string>
+    <string name="last_name">اسم العائلة</string>
+    <string name="age">العمر</string>
+    <string name="license_type">نوع الرخصة</string>
+    <string name="driver_id">معرف السائق</string>
+    <string name="base_fare">الأجرة الأساسية (درهم)</string>
+    <string name="price_per_km">السعر لكل كم (درهم)</string>
+    <string name="price_per_min">السعر لكل دقيقة (درهم)</string>
+    <string name="save_settings">حفظ</string>
+    <string name="settings_saved">تم حفظ الإعدادات بنجاح!</string>
+    <string name="error_saving">خطأ في حفظ الإعدادات</string>
+    <string name="language_changed">تم تغيير اللغة! إعادة التشغيل…</string>
+    <string name="profile_picture">صورة الملف الشخصي</string>
+    <string name="change_photo">تغيير الصورة</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="logout_confirm">هل أنت متأكد من تسجيل الخروج؟</string>
+    <string name="yes">نعم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="photo_updated">تم تحديث الصورة! انقر على حفظ.</string>
+    <string name="error_loading_image">خطأ في تحميل الصورة</string>
+
+    <!-- Languages -->
+    <string name="english">English</string>
+    <string name="french">Français</string>
+    <string name="arabic">العربية</string>
+
+    <!-- Theme -->
+    <string name="light_theme">فاتح</string>
+    <string name="dark_theme">داكن</string>
+    <string name="system_theme">افتراضي النظام</string>
+
+    <!-- History -->
+    <string name="ride_statistics">إحصائيات الرحلات</string>
+    <string name="total_rides">إجمالي الرحلات</string>
+    <string name="total_earned">إجمالي الأرباح</string>
+    <string name="recent_rides">الرحلات الأخيرة</string>
+    <string name="clear_all">مسح الكل</string>
+    <string name="delete">حذف</string>
+    <string name="no_rides_yet">لا توجد رحلات بعد</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="clear_history_confirm">هل أنت متأكد من حذف جميع سجلات الرحلات؟</string>
+
+    <!-- Notifications -->
+    <string name="trip_ended">انتهت الرحلة</string>
+    <string name="trip_summary">المسافة: %1$s كم | الوقت: %2$s دقيقة | الأجرة: %3$s درهم</string>
+    <string name="active_ride">رحلة نشطة</string>
+    <string name="trip_in_progress_notification">الرحلة قيد التقدم</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_required">إذن الموقع مطلوب</string>
+    <string name="notification_permission_required">إذن الإشعارات مطلوب</string>
+
+    <!-- Errors -->
+    <string name="error_opening_profile">خطأ في فتح الملف الشخصي</string>
+</resources>

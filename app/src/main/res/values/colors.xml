@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_blue">#2196F3</color>
+    <!-- Premium Modern Colors - Light Mode -->
+
+
+    <color name="taxi_yellow">#FFC107</color>
+    <color name="taxi_yellow_dark">#FFA000</color>
+    <color name="taxi_yellow_light">#FFECB3</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="light_gray">#F5F5F5</color>
+    <color name="medium_gray">#E0E0E0</color>
+    <color name="dark_gray">#212121</color>
+
+    <color name="red">#F44336</color>
+    <color name="red_dark">#D32F2F</color>
+
+    <color name="blue">#2196F3</color>
+    <color name="blue_dark">#1976D2</color>
+    <color name="blue_light">#E3F2FD</color>
+
+    <color name="green">#4CAF50</color>
+    <color name="green_dark">#388E3C</color>
+    <color name="green_light">#E8F5E9</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F8F9FA</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_elevated">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_disabled">#BDBDBD</color>
+
+    <!-- Input Colors -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#E0E0E0</color>
+    <color name="input_text">#212121</color>
+
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#4D000000</color>
+    <!-- prifle page  -->
+
+        <color name="background_dark">#121212</color>
+        <color name="surface_dark">#1E1E1E</color>
+        <color name="surface_light">#2D2D2D</color>
+        <color name="surface_stroke">#404040</color>
+
+
+
+
+
+</resources>
